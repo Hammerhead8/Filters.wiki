@@ -3,6 +3,8 @@ This library is intended to be used on its own, so it does not have a way to bui
 
 The reason this isn't supported is because this library grew out of a simple need for a program to quickly calculate the transfer function of continuous-time filters without using tables.
 
+The updates branch will always be the most up-to-date version.
+
 # Compiling in Linux
 Compiling is done the same as any other program using separate source files. Using g++ with the main source file being test.cpp, it can be compiled using `g++ test.cpp filters.cpp -o test`.
 
