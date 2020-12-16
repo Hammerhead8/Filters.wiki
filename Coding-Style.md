@@ -1,5 +1,4 @@
 # Guidelines
-In general the coding style will follow the GNU coding style.
 * Variable names:  `variable_name`
 * Function names:  `functionName ()`. Note the space between the function name and the parentheses.
 * Class names:  `ClassName`
