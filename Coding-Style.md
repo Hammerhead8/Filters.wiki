@@ -9,15 +9,35 @@
 * Always use a space between a function name, `if`, or a loop and the parentheses.Always put the open brace `{` in column one for functions but leave it inline for conditionals and loops.
 * Keep the function name and return type on separate lines.
 ```
+class
+NewFilter
+{
+        public:
+                ...
+
+        private:
+                ...
+};
+
 int
 main ()
 {
 	if (...) {
 		...
 	}
+        else if (...) {
+                ...
+        }
+        else {
+                ...
+        }
 
 	for (...) {
 		...
 	}
+
+        while (...) {
+                ...
+        }
 }
 ```
